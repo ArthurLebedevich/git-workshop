@@ -5,3 +5,4 @@ To jest mój pierwszy projekt Git!
 
 ## Autor
 Arthur Lebedevich
+## Nowa funkcja

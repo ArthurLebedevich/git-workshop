@@ -1,1 +1,3 @@
+Wersja finalna: Połączenie A i B
 Wersja A: Zmiana z brancha A
+Wersja B: Zmiana z brancha B
